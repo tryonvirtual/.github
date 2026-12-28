@@ -15,13 +15,16 @@
 ---
 
 **TryOn Virtual** adds virtual try-on to online stores: **AI photo try-on** (a shopper uploads a photo
-and sees the product on themselves) for clothing, shoes, bags and jewelry, and **real-time AR** through
-the camera for eyewear and watches.
+and sees the product on themselves) for clothing, shoes, bags, jewelry and beauty, and **real-time AR**
+through the camera for eyewear, watches, earrings, necklaces and bracelets.
 
 | | Where | |
 |---|---|---|
 | 🛍️ **Shopify app** | Shopify App Store | [apps.shopify.com/virtualtryon](https://apps.shopify.com/virtualtryon) |
 | 🧩 **WooCommerce plugin** | WordPress / WooCommerce | [tryon-virtual-try-on](https://github.com/tryonvirtual/tryon-virtual-try-on) · [guide](https://docs.tryonvirtual.com/woocommerce/install/) |
 | 🔌 **REST API** | Any store or platform | [Quickstart](https://docs.tryonvirtual.com/developers/quickstart/) · [OpenAPI](https://api.integration.tryonvirtual.com/openapi.yaml) |
+| 📦 **TypeScript client** | npm | [virtual-try-on-js](https://github.com/tryonvirtual/virtual-try-on-js) · [`@tryonvirtual/sdk`](https://www.npmjs.com/package/@tryonvirtual/sdk) |
 
-Building with an AI agent? Point it at [docs.tryonvirtual.com/llms.txt](https://docs.tryonvirtual.com/llms.txt).
+Building with an AI coding agent? Point it at [AGENTS.md](https://github.com/tryonvirtual/virtual-try-on-js/blob/main/AGENTS.md):
+it walks the agent from an empty store to a working try-on button. Full docs for agents:
+[docs.tryonvirtual.com/llms.txt](https://docs.tryonvirtual.com/llms.txt).
