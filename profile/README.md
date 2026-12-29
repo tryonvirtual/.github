@@ -24,6 +24,7 @@ through the camera for eyewear, watches, earrings, necklaces and bracelets.
 | 🧩 **WooCommerce plugin** | WordPress / WooCommerce | [tryon-virtual-try-on](https://github.com/tryonvirtual/tryon-virtual-try-on) · [guide](https://docs.tryonvirtual.com/woocommerce/install/) |
 | 🔌 **REST API** | Any store or platform | [Quickstart](https://docs.tryonvirtual.com/developers/quickstart/) · [OpenAPI](https://api.integration.tryonvirtual.com/openapi.yaml) |
 | 📦 **TypeScript client** | npm | [virtual-try-on-js](https://github.com/tryonvirtual/virtual-try-on-js) · [`tryonvirtual`](https://www.npmjs.com/package/tryonvirtual) |
+| 💬 **Plugin for AI assistants** | Claude, ChatGPT, Codex | [virtual-try-on-plugin](https://github.com/tryonvirtual/virtual-try-on-plugin) · [guide](https://docs.tryonvirtual.com/ai-assistants/) |
 
 Building with an AI coding agent? Point it at [AGENTS.md](https://github.com/tryonvirtual/virtual-try-on-js/blob/main/AGENTS.md):
 it walks the agent from an empty store to a working try-on button. Full docs for agents:
